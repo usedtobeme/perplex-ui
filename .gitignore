@@ -1,0 +1,11 @@
+# Node
+node_modules/
+
+# Dist folders
+dist/
+
+# Claude configuration
+.claude/
+
+# Storybook static files
+storybook-static/
