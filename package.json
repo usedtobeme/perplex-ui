@@ -1,0 +1,65 @@
+{
+  "name": "perplex-ui",
+  "version": "0.1.0",
+  "description": "Design system and component library for perplex products",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/perplex/perplex-ui.git"
+  },
+  "keywords": [
+    "design-system",
+    "react",
+    "components",
+    "ui"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "build": "rspack build",
+    "build:storybook": "storybook build",
+    "check": "biome check --write",
+    "dev": "rspack dev",
+    "format": "biome format --write",
+    "preview": "rspack preview",
+    "storybook": "storybook dev -p 6006",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.1.1",
+    "@vanilla-extract/css": "^1.17.0",
+    "@vanilla-extract/recipes": "^0.5.6",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.0.6",
+    "@rspack/cli": "^1.4.11",
+    "@rspack/core": "^1.4.11",
+    "@rspack/plugin-react-refresh": "^1.4.3",
+    "@storybook/addon-docs": "^9.0.17",
+    "@storybook/addon-webpack5-compiler-swc": "^3.0.0",
+    "@storybook/react": "^9.0.17",
+    "@storybook/react-webpack5": "^9.0.17",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "react-refresh": "^0.17.0",
+    "@vanilla-extract/webpack-plugin": "^2.3.22",
+    "storybook": "^9.0.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.0"
+  },
+  "peerDependencies": {
+    "react": ">=19.0.0",
+    "react-dom": ">=19.0.0"
+  }
+}
